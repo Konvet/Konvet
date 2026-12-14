@@ -36,6 +36,10 @@
 Самостоятельный проект по анализу данных заболеваний животных с использованием telegram-бота на Python и локальной базы SQLite.  
 📌 [Vet-analytics-bot](https://github.com/Konvet/Vet-analytics-bot)
 
+### Pet-проект: Excel + Yandex DataLens
+Самостоятельный проект по анализу юнит экономики датасета с Ozon. 
+
+
 ### 🚀 Hackathons: Python + pandas + презентационные навыки
 Решение кейсов на основе **реальных данных** от компаний - от EDA и гипотез до выводов и презентаций.    
 📌 [T-bank](https://github.com/Konvet/Hackathons/tree/main/T-bank)
